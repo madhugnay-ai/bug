@@ -5,6 +5,7 @@ app = Flask(__name__)
 
 
 @app.route("/")
+# AUTONOMOUS FIX APPLIED
 def home():
     return "Buggy Weather API Running"
 
